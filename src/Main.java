@@ -17,6 +17,7 @@ public class Main {
 
         System.out.println(library.totalBooksInLibrary());
         System.out.println(library.findByTitle("Капитанская дочка"));
-        System.out.println(library.findByTitle(2));
+//        System.out.println(library.findByTitle(2));
+        System.out.println(library.toString());
     }
 }

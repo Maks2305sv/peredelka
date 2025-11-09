@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class Rack {
     private Shelf[] shelves;
 
@@ -31,6 +33,11 @@ public class Rack {
         return -1;
     }
 
-
+    @Override
+    public String toString() {
+        return "Rack{" +
+                "shelves=" + Arrays.toString(shelves) +
+                '}';
+    }
 }
 
